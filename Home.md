@@ -100,4 +100,4 @@ By focusing on the underlying concepts and systems, you’ll be able to build no
 ***
 ## Guide
 
-* [Creating the Application Window]()
+* [Creating the Application Window](https://github.com/BriannaLadson/TkTrading-Game/wiki/Creating-the-Application-Window)
