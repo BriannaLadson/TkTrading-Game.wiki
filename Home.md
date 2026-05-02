@@ -1,18 +1,11 @@
-# Build a Trading Game in Python Tkinter | A Self Learning Guide
-In this guide, we’ll cover the knowledge you need to create a trading game using Python and Tkinter. Instead of giving you a line-by-line tutorial, this guide will provide a roadmap for self-learning.
+# Build a Trading Game in Python Tkinter
+In this project, you'll build a trading game using Python and Tkinter.
 
-***
+This project is available in two formats:
+* **Self-Learning Guide** - Focuses on understanding systems so you can build the project on your own.
+* **Step-by-Step Tutorial** - Walks you through the implementation line by line
 
-## Why Not a Line-By-Line Tutorial?
-In traditional coding tutorials, the instructor walks you through a project line by line, explaining what each piece of code does.
-
-While this can be helpful, it doesn’t fully prepare you to build projects on your own — especially larger, more complex ones.
-
-The goal of this guide is to move you toward independence. Instead of relying on step-by-step instructions, you’ll learn how to:
-
-* Understand what knowledge is required for each part of the project.
-* Learn from carefully selected resources.
-* Apply that knowledge to build the system yourself.
+Both approaches lead to the same final project, but differ in how you learn.
 
 ***
 
@@ -71,33 +64,59 @@ You’ll be building a 2D grid-based trading game with a dynamic economy.
 * Full game state persistence
 
 ***
+## Choose Your Learning Path
+### Self-Learning Guide
+This approach is designed to help you become more independent as a developer.
+
+Instead of following step by step, you'll:
+* Learn what knowledge is required for each system
+* Use guided resources
+* Apply what you learn to build each part yourself
+
+This is best if your goal is to understand how to design and build systems without relying on tutorials.
+
+### Step-By-Step Tutorial
+This approach walks you through the project line by line.
+
+Each part focuses on building a specific system, gradually expanding the project into a complete game.
+
+This is best if your prefer structured guidance or are newer to building larger projects.
+
+***
 
 ## Where to Get the Project
-The project code is available here on GitHub. I suggest downloading the code and playing the game a bit to determine if this guide will teach you something that you need.
+The full project is available on GitHub.
+
+You can:
+* Build everything from scratch
+* Use the code as a reference
+* Explore the finished system before starting
 
 ***
 
 ## Prerequisites
-This guide assumes you already have a basic understanding of Python.
-
-You don’t need prior experience with Tkinter. You’ll learn how to use it as part of building the project.
-
-More specifically, you should be comfortable with:
+You should have a basic understanding of Python:
 * Variables, functions, and classes
-* Dictionaries and lists
-* Basic object-oriented programming (OOP) concepts
-* Reading and writing simple Python code
+* Lists and dictionaries
+* Basic object-oriented programming (OOP)
 
-Everything related to Tkinter and game structure will be introduced as part of the building process, rather than requiring separate study beforehand.
+No prior experience with Tkinter is required.
 
 ***
 
-## Conclusion
-The goal of this guide is not to walk you through every line of code, but to help you understand how a complete system like this is designed and structured.
+## Goal of This Project
+The goal isn't just to build a trading game - it's to understand how systems like this are designed and connected.
 
-By focusing on the underlying concepts and systems, you’ll be able to build not just this project, but future projects without relying on step-by-step instructions.
+By the end, you should be able to:
+* Break down complex systems into manageable parts
+* Design your own game systems
+* Build projects without relying entirely on step-by-step tutorials
+
 
 ***
 ## Guide
 
 * [Creating the Application Window](https://github.com/BriannaLadson/TkTrading-Game/wiki/Creating-the-Application-Window)
+
+***
+## Tutorial
