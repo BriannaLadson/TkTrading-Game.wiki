@@ -116,7 +116,7 @@ By the end, you should be able to:
 ***
 ## Self-Learning Guide
 
-* [Self-Learning Guide: Creating the Application Window](https://github.com/BriannaLadson/TkTrading-Game/wiki/Creating-the-Application-Window)
+* [Self-Learning Guide: Creating the Application Window](https://github.com/BriannaLadson/TkTrading-Game/wiki/Self%E2%80%90Learning-Guide:-Creating-the-Application-Window)
 
 ***
 ## Coding Tutorial
