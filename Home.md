@@ -120,3 +120,4 @@ By the end, you should be able to:
 
 ***
 ## Coding Tutorial
+* [Coding Tutorial: Creating the Application Window](https://github.com/BriannaLadson/TkTrading-Game/wiki/Coding-Tutorial-%E2%80%90-Creating-the-Application-Window)
